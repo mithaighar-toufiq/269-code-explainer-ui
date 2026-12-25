@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:#0b1f1f;color:#e8f4f1;line-height:1.55}
+.top{display:flex;gap:18px;align-items:center;padding:28px 22px 16px;max-width:1020px;margin:0 auto}
+.kicker{margin:0;color:#2dd4bf;letter-spacing:2px;text-transform:uppercase;font-size:13px;font-weight:bold}
+h1{margin:4px 0;font-size:36px;line-height:1.1}
+.sub{margin:0;color:#b9d4ce;max-width:700px}
+main{max-width:1020px;margin:0 auto;padding:0 22px 30px;display:grid;gap:18px}
+.notice{background:#123333;border-left:5px solid #f2b33d;padding:14px 16px;border-radius:6px}
+.card{background:#f2f7f5;color:#17302c;border-radius:10px;padding:20px}
+.card h2{margin:0 0 12px;font-size:22px}
+.card h3{margin:18px 0 8px}
+.muted{color:#55706a;font-size:14px}
+.error{color:#b3261e;min-height:20px;font-weight:bold}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:12px 0}
+label{font-size:14px;display:grid;gap:4px;font-weight:bold}
+select{font:inherit;font-weight:normal;padding:9px;border:1px solid #8fb3ab;border-radius:6px;background:#fff;color:#17302c}
+textarea{width:100%;resize:vertical;font-family:'Courier New',monospace;font-size:14px;padding:12px;border:1px solid #8fb3ab;border-radius:8px;background:#0f2e2e;color:#d9f2ec}
+button{font:inherit;padding:10px 14px;border:1px solid #0f5c52;border-radius:6px;background:#fff;color:#0f5c52;cursor:pointer}
+button:hover{background:#dff0ec}
+button.primary{background:#0f5c52;color:#ffffff}
+button.primary:hover{background:#15756a}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.stat{background:#0f2e2e;color:#e8f4f1;border-radius:8px;padding:12px}
+.stat b{display:block;font-size:24px;color:#2dd4bf}
+.stat span{font-size:13px}
+.tableWrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid #cfdfda;vertical-align:top}
+td.code{font-family:'Courier New',monospace;font-size:13px;white-space:pre-wrap;word-break:break-word;min-width:220px}
+td.type{font-weight:bold;color:#0f5c52;white-space:nowrap}
+ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.historyItem{border-bottom:1px solid #cfdfda;padding:10px 0;font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.historyItem .btns{display:flex;gap:8px}
+footer{text-align:center;padding:22px;color:#b9d4ce}
+@media(max-width:640px){h1{font-size:29px}.top{flex-direction:column;align-items:flex-start}}

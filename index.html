@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>269 Code Explainer UI - AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo" aria-hidden="true">
+    <svg viewBox="0 0 64 64" width="58" height="58"><rect x="2" y="2" width="60" height="60" rx="10" fill="#0f2e2e"/><path d="M24 18 L12 32 L24 46" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 18 L52 32 L40 46" fill="none" stroke="#f2b33d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><line x1="35" y1="16" x2="29" y2="48" stroke="#e8f4f1" stroke-width="4" stroke-linecap="round"/></svg>
+  </div>
+  <div>
+    <p class="kicker">Project 269 - AI</p>
+    <h1>Code Explainer UI</h1>
+    <p class="sub">Paste JavaScript or Python code and get a line-by-line reading of its structure: functions, loops, conditionals, variables, returns and complexity notes.</p>
+  </div>
+</header>
+<main>
+  <section class="notice"><strong>Honest label:</strong> this is a local, pattern-based analyser, not a cloud LLM and not a compiler. It matches text patterns line by line, so it can describe structure but cannot know what your code is for, whether it is correct, or what it will output. Unusual syntax may be misread or flagged as unsupported. Treat every explanation as a reading aid, not a verdict.</section>
+
+  <section class="card">
+    <h2>1. Paste your code</h2>
+    <div class="controls">
+      <label>Language
+        <select id="langSelect">
+          <option value="auto" selected>Auto-detect</option>
+          <option value="javascript">JavaScript</option>
+          <option value="python">Python</option>
+        </select>
+      </label>
+      <button type="button" id="btnSampleJs">Load JavaScript sample</button>
+      <button type="button" id="btnSamplePy">Load Python sample</button>
+      <button type="button" id="btnClear">Clear</button>
+    </div>
+    <textarea id="codeInput" rows="14" spellcheck="false" placeholder="Paste JavaScript or Python code here..."></textarea>
+    <p class="muted" id="lineCount">0 lines</p>
+    <p class="error" id="errorMsg" role="alert"></p>
+    <div class="controls"><button type="button" id="btnAnalyze" class="primary">Explain this code</button></div>
+  </section>
+
+  <section class="card" id="resultCard" hidden>
+    <h2>2. Structure summary</h2>
+    <p class="muted" id="detectedNote"></p>
+    <div class="stats" id="stats"></div>
+    <h3>Complexity and structure notes</h3>
+    <ul id="notesList"></ul>
+    <h3>Unsupported or risky constructs</h3>
+    <ul id="warningsList"></ul>
+  </section>
+
+  <section class="card" id="linesCard" hidden>
+    <h2>3. Line-by-line explanation</h2>
+    <p class="muted">Blank lines are skipped. Code is shown exactly as pasted and is escaped before display, so pasted markup cannot run in this page.</p>
+    <div class="tableWrap"><table>
+      <thead><tr><th>Line</th><th>Code</th><th>Type</th><th>Explanation</th></tr></thead>
+      <tbody id="linesBody"></tbody>
+    </table></div>
+  </section>
+
+  <section class="card">
+    <h2>Analysis history</h2>
+    <p class="muted">Past analyses are summarised and saved in this browser only. Loading one restores its code so you can re-run it.</p>
+    <div id="historyList"></div>
+    <div class="controls"><button type="button" id="btnClearHistory">Clear history</button></div>
+  </section>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body>
+</html>
